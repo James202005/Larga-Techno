@@ -9,6 +9,40 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_margin="16dp"
+        android:text="Back"
+        app:cornerRadius="20dp"
+        android:backgroundTint="@color/larga_blue"
+        android:textColor="@android:color/white" />
+
+    <!-- Status banner (shown after pinging) -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/statusCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="4dp">
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            android:text="Waiting for driver..."
+            android:textColor="@color/larga_blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </com.google.android.material.card.MaterialCardView>
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -77,7 +111,7 @@
         app:cardElevation="8dp"
         app:cardCornerRadius="16dp"
         app:behavior_hideable="true"
-        app:behavior_peekHeight="60dp"
+        app:behavior_peekHeight="0dp"
         app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
 
         <LinearLayout
@@ -94,37 +128,47 @@
                 android:background="@android:color/darker_gray" />
 
             <TextView
-                android:id="@+id/txtVehicleType"
+                android:id="@+id/txtBottomSheetTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Vehicle: ----"
+                android:text="Driver Found!"
                 android:textSize="20sp"
+                android:textColor="@color/larga_blue"
                 android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/txtDriverName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Driver: John Doe" />
+                android:layout_marginTop="8dp"
+                android:text="Driver: ---"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/txtVehicleType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Vehicle: ---"
+                android:textSize="16sp" />
 
             <TextView
                 android:id="@+id/txtDestination"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Destination: BILTAP LOOP" />
+                android:layout_marginTop="4dp"
+                android:text="Destination: BILTAP LOOP"
+                android:textSize="16sp" />
 
             <TextView
                 android:id="@+id/txtSeats"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Available Seats: 2" />
+                android:layout_marginTop="4dp"
+                android:text="Your party: ---"
+                android:textSize="16sp" />
 
-            <TextView
-                android:id="@+id/txtEta"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="ETA: 5 mins" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -28,5 +28,8 @@ data class PassengerPing(
     val lat: Double = 0.0,
     val lon: Double = 0.0,
     val passengerCount: Int = 1,
-    val status: String = "waiting" // "waiting", "onboard", "completed"
+    val status: String = "waiting", // "waiting", "accepted", "onboard", "completed"
+    val driverId: String = "",
+    val driverName: String = "",
+    val driverVehicle: String = ""
 )

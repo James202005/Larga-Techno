@@ -1,25 +1,37 @@
 {
   "project_info": {
-    "project_number": "1234567890",
-    "project_id": "larga-tricycle-dummy",
-    "storage_bucket": "larga-tricycle-dummy.appspot.com"
+    "project_number": "825818276374",
+    "firebase_url": "https://larga-8fca6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "larga-8fca6",
+    "storage_bucket": "larga-8fca6.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1234567890:android:abcdef123456",
+        "mobilesdk_app_id": "1:825818276374:android:819e27f7a6f09b19dd8b37",
         "android_client_info": {
           "package_name": "com.example.largatricycle"
         }
       },
+      "oauth_client": [
+        {
+          "client_id": "825818276374-sr3p6vsbaivjga17pp4gtnk68m65aolu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "dummy_api_key"
+          "current_key": "AIzaSyD_N7vWL98WrcxQFLjMYqNpi1UByrldNlo"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "825818276374-sr3p6vsbaivjga17pp4gtnk68m65aolu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
